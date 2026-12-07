@@ -56,7 +56,7 @@ st.markdown("""
         --bg-dark: #0a0a0c;
         --sidebar-bg: #0d0d10;
         --surface-raised: #15151b;
-        --card-bg: rgba(255, 255, 255, 0.05);
+        --card-bg: rgba(255, 255, 255, 0.06);
         --soft-bg: rgba(255, 255, 255, 0.035);
         --glass-border: rgba(255, 255, 255, 0.1);
         --primary-accent: #6366f1;
